@@ -1,0 +1,53 @@
+ /* color 1  11224E
+ color 2   */
+
+body{
+    background-color: #FFC50F;
+}
+
+.tagline{
+    font-size: 70px;
+    font-weight: 800;
+}
+
+.gallaryimg img{
+    height: 600px;
+    aspect-ratio: 9/16;
+    object-fit: cover;
+    transition: .9s;
+
+
+}
+.gallaryimg img:hover{
+scale: 1.1;
+
+}
+
+.gallaryimg{
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 50px;
+    padding: 100px 0px;
+
+    background-image: linear-gradient(white,#FFC50F);
+}
+
+.slideimg{
+    height: 100px;
+    width: 100px;
+    border-radius: 100px;
+
+}
+
+.brand{
+    display: flex;
+    justify-content: space-evenly;
+}
+
+.brand img{
+    width: 20%;
+    aspect-ratio: 1/1;
+    object-fit: scale-down;
+    filter: invert(1);
+}
